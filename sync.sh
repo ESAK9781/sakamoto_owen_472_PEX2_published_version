@@ -1,0 +1,1 @@
+scp ./rover_driver.py ./model_config.json ./top.h5 myrover:/home/usafa/Desktop/speedracer/

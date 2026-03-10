@@ -1,0 +1,1 @@
+{"use_masking": true, "white_threshold": 166, "denoise_size": 3, "resize_W": 160, "resize_H": 120, "crop_T": 40, "crop_B": 120, "stats": {"t_min": 1238.0, "t_max": 2006.0, "s_min": 1171.0, "s_max": 1789.0}}

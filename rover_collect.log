@@ -1,0 +1,180 @@
+2026-02-10 10:41:30,476 [INFO ]  Connecting to device 127.0.0.1:14550 with baud rate 115200...
+2026-02-10 10:41:35,519 [WARNI]  Link timeout, no heartbeat in last 5 seconds
+2026-02-10 10:42:00,499 [ERROR]  Exception in MAVLink input loop
+Traceback (most recent call last):
+  File "/home/usafa/ardupilot/venv/lib/python3.12/site-packages/dronekit/mavlink.py", line 211, in mavlink_thread_in
+    fn(self)
+  File "/home/usafa/ardupilot/venv/lib/python3.12/site-packages/dronekit/__init__.py", line 1370, in listener
+    raise APIException('No heartbeat in %s seconds, aborting.' %
+dronekit.APIException: No heartbeat in 30 seconds, aborting.
+2026-02-17 10:20:54,797 [INFO ]  Connecting to device 127.0.0.1:14550 with baud rate 115200...
+2026-02-17 10:20:59,847 [WARNI]  Link timeout, no heartbeat in last 5 seconds
+2026-02-17 10:21:24,835 [ERROR]  Exception in MAVLink input loop
+Traceback (most recent call last):
+  File "/home/usafa/.local/lib/python3.8/site-packages/dronekit/mavlink.py", line 211, in mavlink_thread_in
+    fn(self)
+  File "/home/usafa/.local/lib/python3.8/site-packages/dronekit/__init__.py", line 1370, in listener
+    raise APIException('No heartbeat in %s seconds, aborting.' %
+dronekit.APIException: No heartbeat in 30 seconds, aborting.
+2026-02-17 10:21:38,726 [INFO ]  Connecting to device /dev/ttyAMC0 with baud rate 115200...
+2026-02-17 10:26:38,827 [INFO ]  Connecting to device /dev/ttyAMC0 with baud rate 115200...
+2026-02-17 10:34:14,237 [INFO ]  Connecting to device /dev/ttyAMC0 with baud rate 115200...
+2026-02-17 10:40:47,480 [INFO ]  Connecting to device /dev/ttyAMC0 with baud rate 115200...
+2026-02-17 10:47:39,829 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-17 10:47:39,844 [DEBUG]  mav recv error: invalid MAVLink prefix '59'
+2026-02-17 10:47:40,020 [INFO ]  EKF2 IMU1 tilt alignment complete
+2026-02-17 10:47:40,021 [INFO ]  EKF2 IMU0 tilt alignment complete
+2026-02-17 10:47:40,049 [INFO ]  EKF2 IMU1 switching to compass 1
+2026-02-17 10:47:40,051 [INFO ]  EKF2 IMU1 MAG1 initial yaw alignment complete
+2026-02-17 10:47:40,061 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-17 10:47:40,062 [INFO ]  ChibiOS: 66e5de0d
+2026-02-17 10:47:40,062 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-17 10:47:40,063 [INFO ]  RCOut: PWM:1-14
+2026-02-17 10:47:40,064 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-17 10:47:40,065 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-17 10:47:40,953 [INFO ]  Device connected.
+2026-02-17 10:47:40,954 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-17 10:50:22,736 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-17 10:50:22,764 [DEBUG]  mav recv error: invalid MAVLink prefix '0'
+2026-02-17 10:50:22,987 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-17 10:50:22,988 [INFO ]  ChibiOS: 66e5de0d
+2026-02-17 10:50:22,989 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-17 10:50:22,990 [INFO ]  RCOut: PWM:1-14
+2026-02-17 10:50:22,991 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-17 10:50:22,991 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-17 10:50:23,981 [INFO ]  Device connected.
+2026-02-17 10:50:24,017 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-17 10:50:42,685 [WARNI]  Warning: Arming Checks Disabled
+2026-02-17 10:50:42,686 [INFO ]  Throttle armed
+2026-02-17 10:58:00,578 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-17 10:58:00,593 [DEBUG]  mav recv error: invalid MAVLink prefix '0'
+2026-02-17 10:58:00,821 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-17 10:58:00,822 [INFO ]  ChibiOS: 66e5de0d
+2026-02-17 10:58:00,822 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-17 10:58:00,823 [INFO ]  RCOut: PWM:1-14
+2026-02-17 10:58:00,824 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-17 10:58:00,825 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-17 10:58:01,703 [INFO ]  Device connected.
+2026-02-17 10:58:01,704 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-17 10:58:25,523 [WARNI]  Warning: Arming Checks Disabled
+2026-02-17 10:58:25,525 [INFO ]  Throttle armed
+2026-02-19 10:09:30,526 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-19 10:09:30,551 [DEBUG]  mav recv error: invalid MAVLink prefix '103'
+2026-02-19 10:09:30,724 [INFO ]  EKF2 IMU0 switching to compass 1
+2026-02-19 10:09:30,726 [INFO ]  EKF2 IMU1 switching to compass 1
+2026-02-19 10:09:30,727 [INFO ]  EKF2 IMU2 switching to compass 1
+2026-02-19 10:09:30,729 [INFO ]  EKF2 IMU0 MAG1 initial yaw alignment complete
+2026-02-19 10:09:30,730 [INFO ]  EKF2 IMU1 MAG1 initial yaw alignment complete
+2026-02-19 10:09:30,732 [INFO ]  EKF2 IMU2 MAG1 initial yaw alignment complete
+2026-02-19 10:09:30,733 [WARNI]  Radio Failsafe
+2026-02-19 10:09:30,734 [INFO ]  EKF2 IMU1 tilt alignment complete
+2026-02-19 10:09:30,735 [INFO ]  EKF2 IMU2 tilt alignment complete
+2026-02-19 10:09:30,736 [INFO ]  EKF2 IMU0 tilt alignment complete
+2026-02-19 10:09:30,784 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-19 10:09:30,785 [INFO ]  ChibiOS: 66e5de0d
+2026-02-19 10:09:30,786 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-19 10:09:30,787 [INFO ]  RCOut: PWM:1-14
+2026-02-19 10:09:30,788 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-19 10:09:30,789 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-19 10:09:31,664 [INFO ]  Device connected.
+2026-02-19 10:09:31,665 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-19 10:10:27,054 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-19 10:10:27,069 [DEBUG]  mav recv error: invalid MAVLink prefix '255'
+2026-02-19 10:10:27,294 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-19 10:10:27,295 [INFO ]  ChibiOS: 66e5de0d
+2026-02-19 10:10:27,295 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-19 10:10:27,296 [INFO ]  RCOut: PWM:1-14
+2026-02-19 10:10:27,297 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-19 10:10:27,297 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-19 10:10:28,180 [INFO ]  Device connected.
+2026-02-19 10:10:28,181 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-19 10:11:00,529 [DEBUG]  RCInput: decoding SBUS(1)
+2026-02-19 10:11:00,530 [INFO ]  Radio Failsafe Cleared
+2026-02-19 10:11:04,988 [WARNI]  Warning: Arming Checks Disabled
+2026-02-19 10:11:04,989 [INFO ]  Throttle armed
+2026-02-19 10:45:49,896 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-19 10:45:49,923 [DEBUG]  mav recv error: invalid MAVLink prefix '77'
+2026-02-19 10:45:50,228 [INFO ]  EKF2 IMU0 switching to compass 1
+2026-02-19 10:45:50,229 [INFO ]  EKF2 IMU1 switching to compass 1
+2026-02-19 10:45:50,230 [INFO ]  EKF2 IMU2 switching to compass 1
+2026-02-19 10:45:50,231 [INFO ]  EKF2 IMU0 MAG1 initial yaw alignment complete
+2026-02-19 10:45:50,232 [INFO ]  EKF2 IMU1 MAG1 initial yaw alignment complete
+2026-02-19 10:45:50,233 [INFO ]  EKF2 IMU2 MAG1 initial yaw alignment complete
+2026-02-19 10:45:50,234 [WARNI]  Radio Failsafe
+2026-02-19 10:45:50,282 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-19 10:45:50,283 [INFO ]  ChibiOS: 66e5de0d
+2026-02-19 10:45:50,283 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-19 10:45:50,284 [INFO ]  RCOut: PWM:1-14
+2026-02-19 10:45:50,285 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-19 10:45:50,286 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-19 10:45:51,169 [INFO ]  Device connected.
+2026-02-19 10:45:51,170 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-19 10:45:57,721 [DEBUG]  RCInput: decoding SBUS(1)
+2026-02-19 10:45:57,723 [INFO ]  Radio Failsafe Cleared
+2026-02-19 10:49:13,949 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-19 10:49:13,964 [DEBUG]  mav recv error: invalid MAVLink prefix '162'
+2026-02-19 10:49:14,184 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-19 10:49:14,185 [INFO ]  ChibiOS: 66e5de0d
+2026-02-19 10:49:14,186 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-19 10:49:14,186 [INFO ]  RCOut: PWM:1-14
+2026-02-19 10:49:14,187 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-19 10:49:14,188 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-19 10:49:15,173 [INFO ]  Device connected.
+2026-02-19 10:49:15,174 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-19 10:49:20,144 [WARNI]  Warning: Arming Checks Disabled
+2026-02-19 10:49:20,145 [INFO ]  Throttle armed
+2026-02-19 11:04:00,551 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-19 11:04:00,577 [DEBUG]  mav recv error: invalid MAVLink prefix '226'
+2026-02-19 11:04:00,801 [WARNI]  Warning: Arming Checks Disabled
+2026-02-19 11:04:00,802 [INFO ]  Throttle armed
+2026-02-19 11:04:00,804 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-19 11:04:00,805 [INFO ]  ChibiOS: 66e5de0d
+2026-02-19 11:04:00,806 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-19 11:04:00,807 [INFO ]  RCOut: PWM:1-14
+2026-02-19 11:04:00,807 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-19 11:04:00,808 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-19 11:04:01,691 [INFO ]  Device connected.
+2026-02-19 11:04:01,692 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-23 10:07:37,769 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-23 10:07:37,795 [DEBUG]  mav recv error: invalid MAVLink prefix '0'
+2026-02-23 10:07:38,134 [INFO ]  EKF2 IMU0 switching to compass 1
+2026-02-23 10:07:38,135 [INFO ]  EKF2 IMU1 switching to compass 1
+2026-02-23 10:07:38,136 [INFO ]  EKF2 IMU2 switching to compass 1
+2026-02-23 10:07:38,137 [INFO ]  EKF2 IMU0 MAG1 initial yaw alignment complete
+2026-02-23 10:07:38,138 [INFO ]  EKF2 IMU1 MAG1 initial yaw alignment complete
+2026-02-23 10:07:38,139 [INFO ]  EKF2 IMU2 MAG1 initial yaw alignment complete
+2026-02-23 10:07:38,228 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-23 10:07:38,229 [INFO ]  ChibiOS: 66e5de0d
+2026-02-23 10:07:38,230 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-23 10:07:38,231 [INFO ]  RCOut: PWM:1-14
+2026-02-23 10:07:38,232 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-23 10:07:38,232 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-23 10:07:39,208 [INFO ]  Device connected.
+2026-02-23 10:07:39,209 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-23 10:07:43,327 [WARNI]  Warning: Arming Checks Disabled
+2026-02-23 10:07:43,328 [INFO ]  Throttle armed
+2026-02-23 10:09:50,164 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-23 10:09:50,182 [DEBUG]  mav recv error: invalid MAVLink prefix '1'
+2026-02-23 10:09:50,366 [INFO ]  Throttle disarmed
+2026-02-23 10:09:50,403 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-23 10:09:50,404 [INFO ]  ChibiOS: 66e5de0d
+2026-02-23 10:09:50,405 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-23 10:09:50,406 [INFO ]  RCOut: PWM:1-14
+2026-02-23 10:09:50,407 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-23 10:09:50,407 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-23 10:09:51,291 [INFO ]  Device connected.
+2026-02-23 10:09:51,293 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-23 10:10:05,822 [WARNI]  Warning: Arming Checks Disabled
+2026-02-23 10:10:05,823 [INFO ]  Throttle armed
+2026-02-23 10:23:58,023 [INFO ]  Connecting to device /dev/ttyACM0 with baud rate 115200...
+2026-02-23 10:23:58,048 [DEBUG]  mav recv error: invalid MAVLink prefix '0'
+2026-02-23 10:23:58,277 [INFO ]  ArduRover V4.3.0-beta10 (d422acda)
+2026-02-23 10:23:58,278 [INFO ]  ChibiOS: 66e5de0d
+2026-02-23 10:23:58,279 [INFO ]  CubeOrange 0020003C 3239510C 38363839
+2026-02-23 10:23:58,280 [INFO ]  RCOut: PWM:1-14
+2026-02-23 10:23:58,280 [INFO ]  IMU0: fast sampling enabled 8.0kHz/1.0kHz
+2026-02-23 10:23:58,281 [INFO ]  IMU2: fast sampling enabled 9.0kHz/1.1kHz
+2026-02-23 10:23:59,158 [INFO ]  Device connected.
+2026-02-23 10:23:59,159 [INFO ]  Device version: APM:Rover-4.3.0-beta0, log=
+2026-02-23 10:24:08,823 [WARNI]  Warning: Arming Checks Disabled
+2026-02-23 10:24:08,824 [INFO ]  Throttle armed
